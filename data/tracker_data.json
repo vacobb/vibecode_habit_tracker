@@ -1,0 +1,23 @@
+{
+    "2026-06": {
+        "2026-06-25": {
+            "mood": "\ud83d\ude42 Good",
+            "habits": [
+                {
+                    "name": "Study",
+                    "completed": true,
+                    "color": "#7A8F7B"
+                },
+                {
+                    "name": "Code",
+                    "completed": true,
+                    "color": "#9DAF96"
+                }
+            ]
+        },
+        "2026-06-24": {
+            "mood": "\ud83d\ude42 Good",
+            "habits": []
+        }
+    }
+}
